@@ -1,0 +1,10 @@
+venv/
+.env
+pycache/
+chromadb/
+push_logs_to_elastic.py
+test_auth.py
+test_backend.py
+test_llm.py
+test_mcp_client.py
+mcp_test.py
